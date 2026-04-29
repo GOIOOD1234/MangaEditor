@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)microsoft.web.webview2\1.0.2957.106\buildTransitive\Microsoft.Web.WebView2.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.web.webview2\1.0.2957.106\buildTransitive\Microsoft.Web.WebView2.targets')" />
+    <Import Project="$(NuGetPackageRoot)system.text.json\9.0.0\buildTransitive\net8.0\System.Text.Json.targets" Condition="Exists('$(NuGetPackageRoot)system.text.json\9.0.0\buildTransitive\net8.0\System.Text.Json.targets')" />
+    <Import Project="$(NuGetPackageRoot)questpdf\2025.7.1\buildTransitive\QuestPDF.targets" Condition="Exists('$(NuGetPackageRoot)questpdf\2025.7.1\buildTransitive\QuestPDF.targets')" />
+    <Import Project="$(NuGetPackageRoot)magick.net-q16-hdri-x86\14.8.1\buildTransitive\netstandard20\Magick.NET-Q16-HDRI-x86.targets" Condition="Exists('$(NuGetPackageRoot)magick.net-q16-hdri-x86\14.8.1\buildTransitive\netstandard20\Magick.NET-Q16-HDRI-x86.targets')" />
+    <Import Project="$(NuGetPackageRoot)cefsharp.common.netcore\139.0.280\buildTransitive\CefSharp.Common.NETCore.targets" Condition="Exists('$(NuGetPackageRoot)cefsharp.common.netcore\139.0.280\buildTransitive\CefSharp.Common.NETCore.targets')" />
+    <Import Project="$(NuGetPackageRoot)cefsharp.common\139.0.280\buildTransitive\CefSharp.Common.targets" Condition="Exists('$(NuGetPackageRoot)cefsharp.common\139.0.280\buildTransitive\CefSharp.Common.targets')" />
+  </ImportGroup>
+</Project>

@@ -1,0 +1,33 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="WpfApp2.Properties.PublishProfiles" GeneratedClassName="Settings1">
+  <Profiles />
+  <Settings>
+    <Setting Name="FontEdit" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Arial</Value>
+    </Setting>
+    <Setting Name="SizeFontEdit" Type="System.Double" Scope="User">
+      <Value Profile="(Default)">12</Value>
+    </Setting>
+    <Setting Name="SizeBrushEdit" Type="System.Double" Scope="User">
+      <Value Profile="(Default)">12</Value>
+    </Setting>
+    <Setting Name="NoteSIze" Type="System.Double" Scope="User">
+      <Value Profile="(Default)">16</Value>
+    </Setting>
+    <Setting Name="BubbleSize" Type="System.Double" Scope="User">
+      <Value Profile="(Default)">12</Value>
+    </Setting>
+    <Setting Name="ColorMangaScrollViewer" Type="System.Drawing.Color" Scope="User">
+      <Value Profile="(Default)">Black</Value>
+    </Setting>
+    <Setting Name="TranslationWAB" Type="System.String" Scope="User">
+      <Value Profile="(Default)">https://www.reverso.net/text-translation</Value>
+    </Setting>
+    <Setting Name="viewTranslationWAB" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="WEBVLS" Type="System.String" Scope="User">
+      <Value Profile="(Default)">https://www.reverso.net/text-translation</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

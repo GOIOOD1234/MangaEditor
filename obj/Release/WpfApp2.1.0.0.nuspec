@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>WpfApp2</id>
+    <version>1.0.0</version>
+    <authors>WpfApp2</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0">
+        <dependency id="DocX" version="4.0.25105.5786" exclude="Build,Analyzers" />
+        <dependency id="Extended.Wpf.Toolkit" version="4.7.25104.5739" exclude="Build,Analyzers" />
+        <dependency id="LiteDB" version="5.0.21" exclude="Build,Analyzers" />
+        <dependency id="Magick.NET-Q16-AnyCPU" version="14.8.0" exclude="Build,Analyzers" />
+        <dependency id="Magick.NET.Core" version="14.8.0" exclude="Build,Analyzers" />
+        <dependency id="Newtonsoft.Json" version="13.0.3" exclude="Build,Analyzers" />
+        <dependency id="QuestPDF" version="2025.7.0" exclude="Build,Analyzers" />
+        <dependency id="System.Drawing.Common" version="9.0.8" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App.WPF" />
+      </group>
+    </frameworkReferences>
+    <contentFiles>
+      <files include="any/net8.0-windows7.0/ICON1.ico" buildAction="Content" />
+    </contentFiles>
+  </metadata>
+  <files>
+    <file src="C:\Users\BRO\Desktop\THIS\WpfApp1\WpfApp2\WpfApp2\bin\Release\net8.0-windows\WpfApp2.runtimeconfig.json" target="lib\net8.0-windows7.0\WpfApp2.runtimeconfig.json" />
+    <file src="C:\Users\BRO\Desktop\THIS\WpfApp1\WpfApp2\WpfApp2\bin\Release\net8.0-windows\WpfApp2.dll" target="lib\net8.0-windows7.0\WpfApp2.dll" />
+    <file src="C:\Users\BRO\Desktop\THIS\WpfApp1\WpfApp2\WpfApp2\ICON1.ico" target="content\ICON1.ico" />
+    <file src="C:\Users\BRO\Desktop\THIS\WpfApp1\WpfApp2\WpfApp2\ICON1.ico" target="contentFiles\any\net8.0-windows7.0\ICON1.ico" />
+  </files>
+</package>
